@@ -5,6 +5,7 @@ All notable changes to this project are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Docs
+- `references/data-formatting.md` has a tr-TR profile: TRY, compact chart axes in `B` and `Mn`, `Europe/Istanbul` (UTC+3 all year), VKN and TCKN identifiers, Turkish dotted/dotless `İ`/`ı` casing, and sorting/search notes.
 - The GitHub Action example in `docs/audit.md` pins `@v0.8.0`.
 
 ## [0.8.0] — 2026-12-23
